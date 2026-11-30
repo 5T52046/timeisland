@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		045AC8C4258D08ED8DCF9B15 /* TimeIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51BF6CAC476314F604E7441 /* TimeIslandApp.swift */; };
+		189F9269A50B1A81CD4EDABA /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 142BFF2B5479D50C8306AB01 /* LaunchAtLogin.swift */; };
+		2113C21A0507C5DAD781B1DE /* IslandPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A73DC6D9F6F8DB4F466A200 /* IslandPanel.swift */; };
+		38181845F6557FDA27798609 /* IslandRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D87C9BDD1BD9642D32C043B /* IslandRootView.swift */; };
+		5461AD52D116D18BA4F8A49B /* TimerPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016C9198B78CCD6209F1AE62 /* TimerPreferences.swift */; };
+		883DB686260849C8219EF0D5 /* IslandModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDC1BE4FBFD7F51024457A99 /* IslandModel.swift */; };
+		B72F0645D1AFEC6333CFC1DF /* DailyGreeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90DCA406EC51785948EFA917 /* DailyGreeting.swift */; };
+		BF4EDC4D9CC3D78F31E0C000 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 27A7D0BA5D6A9849479C57B5 /* AppIcon.icns */; };
+		C2A55EF7CD8C43FE3F2891BB /* RestTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAD10A5A5EC9B5B61D81307 /* RestTimer.swift */; };
+		CCE34A8FA4F66F1F042702AF /* IslandWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F458D4B04739A8A7DF42A4DB /* IslandWindowController.swift */; };
+		E9D754C68A61C2A461BC9199 /* MenuBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09AF58D507B0E13DABD89C62 /* MenuBar.swift */; };
+		EEE459F163D155DCEF6573CD /* NotchMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB373163CF810024B49F6269 /* NotchMetrics.swift */; };
+		F676AF0797CBE4C2ABD15A11 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A72945285A74A829F6C2C1 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		016C9198B78CCD6209F1AE62 /* TimerPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerPreferences.swift; sourceTree = "<group>"; };
+		09AF58D507B0E13DABD89C62 /* MenuBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBar.swift; sourceTree = "<group>"; };
+		142BFF2B5479D50C8306AB01 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		27A7D0BA5D6A9849479C57B5 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		3BAD10A5A5EC9B5B61D81307 /* RestTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTimer.swift; sourceTree = "<group>"; };
+		5B12A324A90C7FB0083D4D0C /* TimeIsland.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeIsland.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CE9857CBAA1FE3385304654 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7A73DC6D9F6F8DB4F466A200 /* IslandPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandPanel.swift; sourceTree = "<group>"; };
+		83A72945285A74A829F6C2C1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8D87C9BDD1BD9642D32C043B /* IslandRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandRootView.swift; sourceTree = "<group>"; };
+		90DCA406EC51785948EFA917 /* DailyGreeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyGreeting.swift; sourceTree = "<group>"; };
+		AB373163CF810024B49F6269 /* NotchMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchMetrics.swift; sourceTree = "<group>"; };
+		F458D4B04739A8A7DF42A4DB /* IslandWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandWindowController.swift; sourceTree = "<group>"; };
+		F51BF6CAC476314F604E7441 /* TimeIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeIslandApp.swift; sourceTree = "<group>"; };
+		FDC1BE4FBFD7F51024457A99 /* IslandModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1026D49198414280C1488317 = {
+			isa = PBXGroup;
+			children = (
+				BE7FEF2228FE9DBF99CC30A6 /* TimeIsland */,
+				D6467A69198BD7CCB5793F28 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45E2EAD3EEF8A352C4D1C101 /* Timer */ = {
+			isa = PBXGroup;
+			children = (
+				90DCA406EC51785948EFA917 /* DailyGreeting.swift */,
+				3BAD10A5A5EC9B5B61D81307 /* RestTimer.swift */,
+				016C9198B78CCD6209F1AE62 /* TimerPreferences.swift */,
+			);
+			path = Timer;
+			sourceTree = "<group>";
+		};
+		5723AEF5EB8A0E0E347670EF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				27A7D0BA5D6A9849479C57B5 /* AppIcon.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6BEAA8CC4B77A0A98064F719 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				142BFF2B5479D50C8306AB01 /* LaunchAtLogin.swift */,
+				09AF58D507B0E13DABD89C62 /* MenuBar.swift */,
+				F51BF6CAC476314F604E7441 /* TimeIslandApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BE7FEF2228FE9DBF99CC30A6 /* TimeIsland */ = {
+			isa = PBXGroup;
+			children = (
+				6BEAA8CC4B77A0A98064F719 /* App */,
+				DE126A0CDE88452800C8DA12 /* Island */,
+				5723AEF5EB8A0E0E347670EF /* Resources */,
+				BEA20CB654BB81B39B3F0006 /* Settings */,
+				45E2EAD3EEF8A352C4D1C101 /* Timer */,
+				5CE9857CBAA1FE3385304654 /* Info.plist */,
+			);
+			path = TimeIsland;
+			sourceTree = "<group>";
+		};
+		BEA20CB654BB81B39B3F0006 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				83A72945285A74A829F6C2C1 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D6467A69198BD7CCB5793F28 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5B12A324A90C7FB0083D4D0C /* TimeIsland.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE126A0CDE88452800C8DA12 /* Island */ = {
+			isa = PBXGroup;
+			children = (
+				FDC1BE4FBFD7F51024457A99 /* IslandModel.swift */,
+				7A73DC6D9F6F8DB4F466A200 /* IslandPanel.swift */,
+				8D87C9BDD1BD9642D32C043B /* IslandRootView.swift */,
+				F458D4B04739A8A7DF42A4DB /* IslandWindowController.swift */,
+				AB373163CF810024B49F6269 /* NotchMetrics.swift */,
+			);
+			path = Island;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		40D702842C451EB7B8D4CA84 /* TimeIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2250BBAF6D4986C5B46E185 /* Build configuration list for PBXNativeTarget "TimeIsland" */;
+			buildPhases = (
+				3D153F54818EDD1680582BBE /* Sources */,
+				5B06C827DBC741D67EEBD038 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeIsland;
+			packageProductDependencies = (
+			);
+			productName = TimeIsland;
+			productReference = 5B12A324A90C7FB0083D4D0C /* TimeIsland.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DA96D610EE4224F4A72F56B1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					40D702842C451EB7B8D4CA84 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 644E96FA8F5EB800F4366148 /* Build configuration list for PBXProject "TimeIsland" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1026D49198414280C1488317;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D6467A69198BD7CCB5793F28 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				40D702842C451EB7B8D4CA84 /* TimeIsland */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5B06C827DBC741D67EEBD038 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF4EDC4D9CC3D78F31E0C000 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D153F54818EDD1680582BBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B72F0645D1AFEC6333CFC1DF /* DailyGreeting.swift in Sources */,
+				883DB686260849C8219EF0D5 /* IslandModel.swift in Sources */,
+				2113C21A0507C5DAD781B1DE /* IslandPanel.swift in Sources */,
+				38181845F6557FDA27798609 /* IslandRootView.swift in Sources */,
+				CCE34A8FA4F66F1F042702AF /* IslandWindowController.swift in Sources */,
+				189F9269A50B1A81CD4EDABA /* LaunchAtLogin.swift in Sources */,
+				E9D754C68A61C2A461BC9199 /* MenuBar.swift in Sources */,
+				EEE459F163D155DCEF6573CD /* NotchMetrics.swift in Sources */,
+				C2A55EF7CD8C43FE3F2891BB /* RestTimer.swift in Sources */,
+				F676AF0797CBE4C2ABD15A11 /* SettingsView.swift in Sources */,
+				045AC8C4258D08ED8DCF9B15 /* TimeIslandApp.swift in Sources */,
+				5461AD52D116D18BA4F8A49B /* TimerPreferences.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		639DC5278F826DBEAEAA37DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		805ABA66CE248CFA3EB3F4B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TimeIsland/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.edydocs.timeisland;
+				PRODUCT_NAME = TimeIsland;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B5016CAEE954B9E449DAB167 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TimeIsland/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.edydocs.timeisland;
+				PRODUCT_NAME = TimeIsland;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CBC8A51287D6811D953CE0A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		644E96FA8F5EB800F4366148 /* Build configuration list for PBXProject "TimeIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				639DC5278F826DBEAEAA37DA /* Debug */,
+				CBC8A51287D6811D953CE0A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2250BBAF6D4986C5B46E185 /* Build configuration list for PBXNativeTarget "TimeIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5016CAEE954B9E449DAB167 /* Debug */,
+				805ABA66CE248CFA3EB3F4B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DA96D610EE4224F4A72F56B1 /* Project object */;
+}
